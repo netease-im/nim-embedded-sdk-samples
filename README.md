@@ -12,6 +12,7 @@
 ├── auth/login/                      # 登录示例
 ├── message/send_receive/            # 发送/接收 P2P 文本消息
 ├── message/recall_msg/              # 发送后撤回消息
+├── message/send_media/              # 发送图片/视频消息（自动上传）
 ├── friend/add_delete/               # 添加/删除好友
 ├── friend/get_friends/              # 获取好友列表、更新备注、查询好友关系
 ├── session/query_sessions/          # 最近会话管理（查询、未读数、删除）
@@ -21,6 +22,8 @@
 ├── user/blacklist_mute/             # 黑名单/静音名单管理
 ├── nos/upload_download/             # NOS 云存储文件上传/下载
 ├── signaling/call/                  # 独立信令呼叫/接听（双端协同）
+├── subscribe_event/publish_subscribe/ # 事件发布与订阅
+├── subscribe_event/subscribe_online/  # 在线状态订阅（双端协同）
 ├── .env.example                     # 凭证配置模板
 ├── .env.local                       # 本地凭证（gitignored）
 └── CMakeLists.txt                   # 示例构建配置
@@ -33,6 +36,7 @@
 | [auth/login](auth/login/) | `login_sample` | SDK 初始化、登录、查询登录状态、登出 |
 | [message/send_receive](message/send_receive/) | `send_receive_sample` | 发送 P2P 文本消息，注册接收回调等待回复 |
 | [message/recall_msg](message/recall_msg/) | `recall_msg_sample` | 发送消息后撤回，注册撤回通知回调 |
+| [message/send_media](message/send_media/) | `send_media_sample` | 发送 P2P 图片/视频消息，自动上传至 NOS 云端 |
 | [friend/add_delete](friend/add_delete/) | `add_delete_sample` | 直接添加好友 → 获取好友资料 → 删除好友 |
 | [friend/get_friends](friend/get_friends/) | `get_friends_sample` | 获取缓存好友列表、更新备注名、查询好友关系 |
 | [session/query_sessions](session/query_sessions/) | `query_sessions_sample` | 查询所有最近会话、未读数管理、删除会话 |
@@ -42,6 +46,8 @@
 | [user/blacklist_mute](user/blacklist_mute/) | `blacklist_mute_sample` | 添加/查询/移除黑名单和静音名单 |
 | [nos/upload_download](nos/upload_download/) | `upload_download_sample` | 上传本地文件至 NOS 云端，下载到本地 |
 | [signaling/call](signaling/call/) | `signaling_call_sample` / `signaling_callee_sample` | 独立信令呼叫/接听双端协同示例 |
+| [subscribe_event/publish_subscribe](subscribe_event/publish_subscribe/) | `publish_subscribe_sample` | 事件发布、订阅、查询、取消订阅 |
+| [subscribe_event/subscribe_online](subscribe_event/subscribe_online/) | `subscribe_online_sample` / `online_publisher_sample` | 在线状态订阅双端协同示例（A 订阅 B 的上下线事件） |
 
 ## 前置条件
 

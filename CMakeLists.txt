@@ -80,6 +80,10 @@ target_link_libraries(send_receive_sample PRIVATE nim_samples_common)
 add_executable(recall_msg_sample message/recall_msg/recall_msg_sample.c)
 target_link_libraries(recall_msg_sample PRIVATE nim_samples_common)
 
+# --- message: Send Media (Image/Video) ---
+add_executable(send_media_sample message/send_media/send_media_sample.c)
+target_link_libraries(send_media_sample PRIVATE nim_samples_common)
+
 # --- friend: Add/Delete Friend ---
 add_executable(add_delete_sample friend/add_delete/add_delete_sample.c)
 target_link_libraries(add_delete_sample PRIVATE nim_samples_common)
@@ -120,3 +124,16 @@ target_link_libraries(signaling_call_sample PRIVATE nim_samples_common)
 # --- signaling: Call (Callee) ---
 add_executable(signaling_callee_sample signaling/call/signaling_callee_sample.c)
 target_link_libraries(signaling_callee_sample PRIVATE nim_samples_common)
+
+
+# --- subscribe_event: Publish / Subscribe Event ---
+add_executable(publish_subscribe_sample subscribe_event/publish_subscribe/publish_subscribe_sample.c)
+target_link_libraries(publish_subscribe_sample PRIVATE nim_samples_common)
+
+# --- subscribe_event: Subscribe Online State (Subscriber) ---
+add_executable(subscribe_online_sample subscribe_event/subscribe_online/subscribe_online_sample.c)
+target_link_libraries(subscribe_online_sample PRIVATE nim_samples_common)
+
+# --- subscribe_event: Subscribe Online State (Publisher) ---
+add_executable(online_publisher_sample subscribe_event/subscribe_online/online_publisher_sample.c)
+target_link_libraries(online_publisher_sample PRIVATE nim_samples_common)
